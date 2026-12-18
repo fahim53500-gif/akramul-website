@@ -1,0 +1,8 @@
+{
+  "name": "SAMIYA SMART LIVE TV+",
+  "description": "Free worldwide HD+ Clear Live TV streaming software with interactive Smart TV remote control, featuring Channel 001 welcome and tribute broadcast to Samiya.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
